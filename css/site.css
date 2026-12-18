@@ -143,6 +143,7 @@ a{color:inherit} img{max-width:100%;height:auto;display:block}
 
 /* inner pages */
 .news .more{margin-top:1.5rem}
+.press-note{font-size:var(--t-small);color:var(--ink-3);line-height:1.55;margin:.1rem 0 1.1rem;max-width:44em}
 /* photo reel: uniform frames that drift slowly and can be scrolled by hand */
 .reel{margin:clamp(3rem,6vw,5rem) calc(var(--pad)*-1) 0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab;outline-offset:4px}
 .reel::-webkit-scrollbar{display:none}
